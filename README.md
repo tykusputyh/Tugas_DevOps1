@@ -1,2 +1,2 @@
-# Tugas_DevOps1
-matkul devops &amp; komputasi awan
+# tugas.devops
+mata kuliah devops &amp; komputasi awan
